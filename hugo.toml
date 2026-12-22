@@ -9,6 +9,10 @@ theme = "kami"
 [taxonomies]
   tag = "tags"
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
 [[menus.main]]
   name = "About"
   pageRef = "about"
