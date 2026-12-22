@@ -20,22 +20,18 @@ talk about weapon design, settings, driving
 # Link to Fights
 Please don't judge my driving I'm still learning...
 
-- Accretion Disk vs Spinning Sand
 
-    https://youtu.be/8l4CQ72SLIo
+- Accretion Disk vs Spinning Sand
+{{< youtube 8l4CQ72SLIo >}}
 
 - Accretion Disk vs Turbulence
-
-    https://youtu.be/ztVCdckvL0Q
+{{< youtube ztVCdckvL0Q >}} 
 
 - Accretion Disk vs Loadout
-
-    https://youtu.be/d6TkXeMPxX8
+{{< youtube d6TkXeMPxX8 >}} 
 
 - Accretion Disk vs Vengeance
-
-    https://youtu.be/hh-nVp7bB3I
+{{< youtube hh-nVp7bB3I >}} 
 
 - Accretion Disk vs Party Pooper
-
-    https://youtu.be/aW3EqdEQDzQ
+{{< youtube aW3EqdEQDzQ >}} 
