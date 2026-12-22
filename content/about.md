@@ -3,6 +3,4 @@ title: "About"
 type: "page"
 ---
 
-This is a demo of the Kami Hugo theme. The theme implements [Tw93's Kami](https://github.com/tw93/kami) print design language for the web — warm parchment background, single ink-blue accent, serif-led typography, no second chromatic color.
-
-Built for long-form bilingual blogs.
+Hello there! I'm Eric, and this is my little corner of the internet. I'm a Mechanical Engineering student and 3D printing enthusiast (proud Ender 3 S1 owner). On here you'll find my various projects as well as links to my socials.
