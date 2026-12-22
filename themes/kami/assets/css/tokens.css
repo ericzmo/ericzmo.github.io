@@ -34,7 +34,7 @@
               "Source Han Serif SC", monospace;
 
   /* Geometry */
-  --measure: 38rem;
+  --measure: 100%; /* content width */
   --grid:    8px;
 }
 
