@@ -1,6 +1,6 @@
 baseURL = 'https://ericzmo.github.io/'
 locale = 'en-us'
-title = "Eric's Personal Website"
+title = "ericmo.net"
 theme = "kami"
 
 [outputs]
@@ -15,14 +15,9 @@ theme = "kami"
   weight = 5
 
 [[menus.main]]
-  name = "Blog"
+  name = "Projects"
   pageRef = "/"
   weight = 10
-
-[[menus.main]]
-  name = "Tags"
-  pageRef = "tags"
-  weight = 20
 
 [markup.goldmark]
 [markup.goldmark.renderer]
