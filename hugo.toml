@@ -1,4 +1,4 @@
-baseURL = 'https://ericzmo.github.io/'
+baseURL = 'https://ericmo.net'
 locale = 'en-us'
 title = "ericmo.net"
 theme = "kami"
