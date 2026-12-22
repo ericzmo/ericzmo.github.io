@@ -1,3 +1,40 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://ericzmo.github.io/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = "Eric's Personal Website"
+theme = "kami"
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[taxonomies]
+  tag = "tags"
+
+[[menus.main]]
+  name = "About"
+  pageRef = "about"
+  weight = 5
+
+[[menus.main]]
+  name = "Blog"
+  pageRef = "/"
+  weight = 10
+
+[[menus.main]]
+  name = "Tags"
+  pageRef = "tags"
+  weight = 20
+
+[markup.goldmark]
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  noClasses = false
+  style = "monokai"
+  lineNumbers = false
+  codeFences = true
+  guessSyntax = true
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 4
