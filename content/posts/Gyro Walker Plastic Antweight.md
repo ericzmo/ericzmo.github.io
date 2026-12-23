@@ -2,7 +2,6 @@
 title: "Gyro Walker - Plastic Antweight Combat Robot"
 date: 2026-12-21
 draft: true
-tags: [Combat Robotics, printing]
 ---
 This is my second combat robot named Gyro Walker. It's a gyroscopic shuffler that weighs 1.5lb and this is my journey building and competing with it. If you are new to combat robotics please read my combat robotics 101 post(ADD A LINK HERE) which explains all the nessecary terminology.
 # Armor Design

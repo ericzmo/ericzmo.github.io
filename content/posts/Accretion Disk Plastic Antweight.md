@@ -2,7 +2,6 @@
 title: "Accretion Disk - Plastic Antweight Combat Robot"
 date: 2026-11-21
 draft: true
-tags: [Combat Robotics, printing]
 ---
 This is my first ever combat robot build named Accretion Disk. It's a horizontal spinner that weighs 1lb and this is my journey building and competing for the first time. If you are new to combat robotics please read my combat robotics 101 post(ADD A LINK HERE) which explains all the nessecary terminology.
 # Armor Design
