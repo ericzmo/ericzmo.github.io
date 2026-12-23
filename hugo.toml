@@ -23,6 +23,11 @@ theme = "kami"
   pageRef = "/"
   weight = 10
 
+[[menus.main]]
+  name = "101 Guides"
+  pageRef = "101 guides"
+  weight = 15
+
 [markup.goldmark]
 [markup.goldmark.renderer]
   unsafe = true
