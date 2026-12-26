@@ -18,7 +18,10 @@ I used some very experimental slicer settings with this armor. Normal choices fo
 # Weapon Design
 ## Design Goals: The weapon had to: 
 - Have good bite
-- 
+- Have good reach
+## Execution
+### Good bite
+
 # Electronics
 list electronics
 # Drivetrain
