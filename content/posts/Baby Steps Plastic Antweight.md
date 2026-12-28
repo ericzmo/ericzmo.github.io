@@ -1,44 +1,40 @@
 ---
 title: "Baby Steps - Plastic Antweight Combat Robot"
 date: 2026-12-21
-draft: true
+draft: false
 ---
-This is my second combat robot named Baby Steps. It's a gyroscopic shuffler that weighs 1.5lb and this is my journey building and competing with it. If you are new to combat robotics please read my combat robotics 101 post(ADD A LINK HERE) which explains all the nessecary terminology.
-# Weapon Design
-Because this bot is all weapon and no drive, I was able to spend considerably more weight on the weapon. Each weapon weighs 100 grams compared the 90 gram weapon on Accretion Disk. Where Accretion Disk focused on having alot of bite in its weapon, I wanted to focus on maximizing the moment of inertia for Baby Steps. Since Baby Steps has no wheels, it is very slow and because bite is dependent on drive speed, no matter what weapon shape I choose, the bite will be poor. Therefore I decided to go all out on moment of inertia. I made a 2 tooth weapon with weighted tips and this nearly doubled the moment compared to the Accretion Disk weapon. Finally to address the fact that in it's last fight, the weapon on Accretion Disk shredded into pieces, I used special extra strength slicer settings from Maker's Muse to squeeze out every last bit of strength the PLA+ could offer. For more information about these settings, [here](https://youtu.be/c7CI6yBTKMc) is a link to the original Maker's Muse video.
-# Electronics
-Accretion Disk used the club provided electronics and while those were great for learning and building a bot for the first time, they were incredibly heavy and took up a huge amount of space. Because of that I decided to invest in a dual brushless ESC with an integrated radio which instantly halved the weight of the electronics and simplified the wiring considerably. The BLDCs are the same as the ones for the weapon on Accretion Disk as they held up and I didn't see a reason to switch to a different one. Thanks to the space savings, I was able to shrink the bot and save even more weight. 
-# Armor Design
-Now to talk about what I used all that weight savings for. The armor on this bot uses crazy experimental slicer settings and is also...hairy? What the hair allows the bot to do is maintain distance from other bots and act as an ablative layer of armor before any spinners touch the real armor. Also the hair can absorb energy from destructive weapons to further reduce the forces on the real armor.
-# Drivetrain
-type of drivetrain and stuff
-# Competition
-placement, talk about the fights
-# Improvements
-talk about weapon design, settings, driving
-# Link to Fights
-Please don't judge my driving I'm still learning...
+![Babysteps](/images/babysteps.png)
 
-- Accretion Disk vs Spinning Sand
+This is my second combat robot named Baby Steps. It's a gyroscopic shuffler that weighs 1.5lb and is the first iteration of a new bot type for me. If you are new to combat robotics please read my [Combat Robotics 101](https://ericmo.net/101-guides/combat-robotics-101/) post which explains how combat robotics works. All files are at the bottom of the page.
+## Design Philosophy
+This bot is all weapon and no drive, so the idea behind it is to be built like a tank, and maximize the amount of energy stored in the weapons. In addition, the electronics was to be made simpler and more robust than my last bot, Accretion Disk, to reduce weight, space, and chance of failure.
+## Weight Budget
+I used Excel to create a weight budget for each part of the bot.
 
-    https://youtu.be/8l4CQ72SLIo
+![Excel Spreadsheet](/images/Excel.png)
 
-- Accretion Disk vs Turbulence
+## Weapon Design
+The goal was to maximize energy, so I had to maximize the moment of inertia and the tip speed of this weapon. Given constraints on the electronics and a direct drive system, I set my weapon diameter to 150mm. The weapon has almost double the moment of inertia compared to my last bot, the downside being to achieve that I had to reduce the bite, which I decided was a nessecary tradeoff. Below are calculations for the weapon and screenshots of it in Orca Slicer.
 
-    https://youtu.be/ztVCdckvL0Q
+![Weapon Diameter Calculations](/images/weapondiametercalcs.png)
 
-- Accretion Disk vs Loadout
+![Weapon in Slicer](/images/weaponslicer.png)
 
-    https://youtu.be/d6TkXeMPxX8
+## Electronics
+To simplify the electronics and reduce weight I bought a dual brushless ESC with an integrated radio to replace most of the electronics in Accretion Disk. Because this bot is all weapon, I could also get rid of the drive ESCs, meaning that the only electronics on this bot were 2 brushless motors, the new dual ESC with integrated radio, and a 3S battery.
 
-- Accretion Disk vs Vengeance
+![Electronics](/images/babystepselectronics.png)
 
-    https://youtu.be/hh-nVp7bB3I
+## Armor Design
+Using the weight savings from electronics, I made the armor much thicker and more angled compared to Accretion Disk, and also increased wall count and infill in the slicer. Additionally I added 3D printed hair on the outside to act as additional ablative armor to reduce energy from spinners and maintain distance between bots.
 
-- Accretion Disk vs Party Pooper
+![Armor](/images/babystepsarmor.png)
 
-    https://youtu.be/aW3EqdEQDzQ
+## Resources
+3mf file: [Download](/downloads/Babysteps_SettingsX2D.3mf)
 
+Dual ESC with radio: https://palmbeachbots.com/products/catalyst-dual-brushless-esc-with-rx-afhds2a
 
+Battery: https://www.amazon.com/OVONIC-Battery-Package-Including-Batteries/dp/B0D3F6NPMF
 
-
+Brushless Motor: https://www.amazon.com/dp/B08KRRWM7F?plpRedirect=mhFallback 

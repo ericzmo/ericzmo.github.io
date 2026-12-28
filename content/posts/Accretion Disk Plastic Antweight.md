@@ -1,36 +1,25 @@
 ---
 title: "Accretion Disk - Plastic Antweight Combat Robot"
 date: 2026-11-21
-draft: true
+draft: false
 ---
-This is my first ever combat robot build named Accretion Disk. It's a horizontal spinner that weighs 1lb and this is my journey building and competing for the first time. If you are new to combat robotics please read my combat robotics 101 post(ADD A LINK HERE) which explains all the nessecary terminology.
-# Armor Design
-## Design Goals: The armor had to be: 
-- Easy to replace
-- Resistent to impacts
-## Execution
-### Easy to replace
-To make the armor easy to replace, the factors I kept in mind when designing the armor was tool access, number of fasteners, and assembly order of operations. The armor was split into a left and right half, with each half being held in place by 2 fasteners, making a total of 4 fasteners for the armor. To furthur improve repairability, I made sure to use only M3 fasteners since M3 is one of the most common fastener sizes and the design could acommodate both sockethead and buttonhead screws. The choice to split the armor into two pieces was to ensure that the armor could be assembled last and therefore dissassembled first withouot needing to dissassemble any other parts of the bot. Also it allows for the ability to replace only half of the armor to save spares and time. Finally all the fasteners were located on the side of the bot on obvious places to allow for good tool access.
-### Resistant to impacts
-This design goal was achieved through proper material selection, geometry, and slicer settings. PLA+ was selected because out of the legal materials, it is the strongest and toughest. The armor also features a slight draft angle which decreases the amount of bite spinners can get on the armor to begin with. Using the same idea the back of the bot is designed as an arc to make it harder for opponents to get a good bite on it. The last geotetric consideration is the location of the split in the armor. I put the split at the middle of the back arc to try to get the armor to act like a compliant spring and lengthen the time of impact and thus decreasing the impulse. 
+![Accretion Disk](/images/accretiondisk.png)
+This is my first ever combat robot build named Accretion Disk. It's a 1 lb horizontal spinner and here's how I made it. If you are new to combat robotics please read my [Combat Robotics 101](https://ericmo.net/101-guides/combat-robotics-101/) post which explains all the nessecary terminology.
+## Design Philosophy
+Because this was my first bot, I wanted to keep the design simple and use only club electronics and filament to reduce cost. In addition it had to be easy to take apart and print so I could iterate easier.
+## Armor Design
 
-I used some very experimental slicer settings with this armor. Normal choices for infill are cubic or gyroid as they have good strength and are 3d infill patterns, meaning they offer more isometric strength. However I decided to use 25% 2D lattice infill with no top or bottom layers. 
-# Weapon Design
-## Design Goals: The weapon had to: 
-- Have good bite
-- Have good reach
-## Execution
-### Good bite
+## Weapon Design
 
-# Electronics
-list electronics
-# Drivetrain
-type of drivetrain and stuff
-# Competition
-placement, talk about the fights
-# Improvements
-talk about weapon design, settings, driving
-# Link to Fights
+## Electronics
+Our club provides a free default electronics kit for builders, so I didn't have to choose any electronics for this project. The setup is very standard, with two brushed DC motors for drive, and a brushless for the weapon with ESCs for all three. It all runs on a 3S battery and the radio is the stock one that came with the controllers the club has in stock.
+## Competition
+Overall the competition went well and Accretion Disk placed 9th out of 25 bots. While some fights were won mostly due to happenstance, Accretion Disk did successfully win by tapoout once, and both losses were to judges decisions rather than knockouts.
+## Improvements
+For a first attempt at a bot it was fairly successful, however there were some pretty major issues. The most obvious was my poor driving skills and I simply didn't get enough practice time with the bot as well as not having fully dialed in the controller settings since it was a rush job to finish the bot before comp. 
+
+The second major limiting factor in the bot was the club electronics. They were fantastic for learning purposes but were so heavy, I had to severely compromise on the weapon and armor to get the bot within weight. In the future I will definately need to buy my own custom electronics
+## Link to Fights
 Please don't judge my driving I'm still learning...
 
 - Accretion Disk vs Spinning Sand
@@ -47,3 +36,17 @@ Please don't judge my driving I'm still learning...
 
 - Accretion Disk vs Party Pooper
 {{< youtube aW3EqdEQDzQ >}} 
+## Resources
+3mf file:
+
+Brushed motor:
+
+Brushless motor:
+
+Dual brushed ESC:
+
+Brushless ESC:
+
+Controller:
+
+Battery: 
